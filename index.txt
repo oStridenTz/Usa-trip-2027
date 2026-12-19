@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رحلة دنفر 2027</title>
+<meta name="description" content="دليل رحلة دنفر والرود تريب في الغرب الأمريكي، شتاء 2027">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbf6ee,#0e1622);--card:light-dark(#fff,#16212f);--ink:light-dark(#1b2633,#eef2f6);--mute:light-dark(#5e6b7a,#a3b3c4);--sky:#1f5f99;--sky2:light-dark(#dcebf7,#183049);--sun:#e8702a;--sand:light-dark(#f6e3cf,#2a2219);--line:light-dark(#eadfd0,#24344a);--ok:#2f8f5b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Tajawal,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--sky)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+h2{font-size:clamp(26px,6vw,34px);line-height:1.15;margin:0 0 6px}
+.lead{color:var(--mute);margin:0 0 20px}
+section{padding:44px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:linear-gradient(#173f6b,#2f78b8 55%,#f2a66b);color:#fff;position:relative;overflow:hidden}
+.hero .wrap{position:relative;z-index:1;padding-top:40px;padding-bottom:170px}
+.hero h1{font-size:clamp(40px,10vw,64px);line-height:1.05;margin:0 0 10px;font-weight:800}
+.hero p{margin:0;font-size:19px;opacity:.95;max-width:34em}
+.cd{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.cd div{background:rgba(255,255,255,.16);backdrop-filter:blur(4px);border-radius:16px;padding:12px 16px;min-width:130px}
+.cd b{display:block;font-size:36px;line-height:1.1}
+.cd span{font-size:14px}
+.hero svg{position:absolute;inset:auto 0 0 0;width:100%;height:200px}
+.stars circle{fill:#fff;opacity:.7}
+</style>
+<header class="hero">
+  <div class="wrap">
+    <h1>رحلة دنفر 2027</h1>
+    <p>من المدينة إلى إسطنبول ثم دنفر، وبعدها رود تريب في الغرب الأمريكي بين الجبال والصحاري والبحيرات.</p>
+    <div class="cd">
+      <div><b id="c1">–</b><span>يوم على السفر</span></div>
+      <div><b id="c2">–</b><span>يوم على الرود تريب</span></div>
+      <div><b>16</b><span>ليلة على الطريق</span></div>
+    </div>
+  </div>
+  <svg viewBox="0 0 900 200" preserveAspectRatio="none" aria-hidden="true">
+    <g class="stars"><circle cx="80" cy="30" r="1.6"/><circle cx="200" cy="55" r="1.2"/><circle cx="340" cy="22" r="1.5"/><circle cx="480" cy="48" r="1.1"/><circle cx="820" cy="35" r="1.4"/></g>
+    <circle cx="700" cy="85" r="30" fill="#ffd8a3"/>
+    <path d="M0 200 L0 120 L100 55 L170 100 L260 30 L360 110 L450 60 L530 115 L630 45 L730 120 L810 80 L900 110 L900 200Z" fill="#2a4767"/>
+    <path d="M260 30 L288 52 L274 49 L260 60 L246 50 L234 53Z M630 45 L654 64 L641 61 L630 70 L619 62 L607 65Z M100 55 L118 70 L108 68 L100 75 L92 69 L84 71Z" fill="#fff"/>
+    <path d="M0 200 L0 150 L90 140 L120 118 L150 118 L170 140 L330 132 L420 148 L560 128 L600 104 L640 104 L660 128 L900 136 L900 200Z" fill="#c4643a"/>
+    <path d="M0 200 L0 172 Q450 160 900 170 L900 200Z" fill="var(--bg)"/>
+    <path d="M60 174 Q450 150 880 166" stroke="#fff" stroke-width="3" stroke-dasharray="10 10" fill="none" opacity=".7"/>
+  </svg>
+</header>
+
+<style>
+nav.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:6px;overflow-x:auto;padding-top:8px;padding-bottom:8px;scrollbar-width:none}
+nav.top a{flex:none;text-decoration:none;color:var(--ink);font-weight:700;padding:9px 14px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:15px}
+html{scroll-padding-top:70px;scroll-behavior:smooth}
+</style>
+<nav class="top" aria-label="أقسام الصفحة">
+  <div class="wrap">
+    <a href="#flights">الطيران</a><a href="#plan">الخطة</a><a href="#route">المسار</a><a href="#budget">الميزانية</a><a href="#pack">التجهيز</a><a href="#tips">نصائح الطريق</a>
+  </div>
+</nav>
+
+<style>
+.legs{display:grid;gap:12px}
+.leg{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.leg .ic{width:52px;height:52px;border-radius:14px;background:var(--sky2);display:grid;place-items:center}
+.leg h3{margin:0;font-size:19px}
+.leg p{margin:0;color:var(--mute);font-size:15px}
+.leg .d{font-weight:800;color:var(--sky);text-align:center;line-height:1.2}
+.leg .d small{display:block;font-weight:500;color:var(--mute);font-size:13px}
+</style>
+<section id="flights">
+  <div class="wrap">
+    <h2>الطيران</h2>
+    <p class="lead">مسار الرحلة من السعودية إلى دنفر</p>
+    <div class="legs" id="legs"></div>
+  </div>
+</section>
+
+<style>
+#plan{background:var(--sand)}
+.tl{position:relative;padding-inline-start:28px}
+.tl::before{content:"";position:absolute;inset-inline-start:9px;top:6px;bottom:6px;width:3px;background:var(--sun);border-radius:3px}
+.st{position:relative;background:var(--card);border-radius:18px;padding:14px 16px;margin-bottom:12px;border:1px solid var(--line)}
+.st::before{content:"";position:absolute;inset-inline-start:-26px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:4px solid var(--sun)}
+.st .when{font-size:14px;font-weight:700;color:var(--sun)}
+.st h3{margin:2px 0;font-size:19px}
+.st p{margin:0;color:var(--mute);font-size:15px}
+.tag{display:inline-block;font-size:12px;background:var(--sky2);color:var(--sky);border-radius:99px;padding:1px 9px;margin-inline-start:6px;vertical-align:middle;font-weight:700}
+</style>
+<section id="plan">
+  <div class="wrap">
+    <h2>خطة الرحلة</h2>
+    <p class="lead">المحطات الرئيسية من البداية للنهاية. اللي عليها "مبدئي" قابلة للتغيير.</p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<style>
+.route{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.stop{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.stop .top{height:84px;display:grid;place-items:center}
+.stop .b{padding:12px 16px 16px}
+.stop h3{margin:0;font-size:19px}
+.stop p{margin:4px 0 0;color:var(--mute);font-size:15px}
+.drive{display:flex;align-items:center;gap:10px;margin-top:18px;background:var(--card);border:1px dashed var(--sun);border-radius:16px;padding:12px 16px;font-size:15px}
+</style>
+<section id="route">
+  <div class="wrap">
+    <h2>المسار المبدئي</h2>
+    <p class="lead">بالسيارة من دنفر إلى فينكس، ثم الـ RV لـ 8 إلى 9 أيام، ثم الرجعة لدنفر.</p>
+    <div class="route" id="stops"></div>
+    <div class="drive"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--sun)" stroke-width="2" aria-hidden="true"><path d="M3 13l2-6h14l2 6v5h-3v-2H6v2H3z"/><circle cx="7.5" cy="13.5" r="1"/><circle cx="16.5" cy="13.5" r="1"/></svg><span>المسافة بين دنفر وفينكس تقريباً 1,300 كم بالطريق، يعني يوم أو يومين سواقة.</span></div>
+  </div>
+</section>
+
+<style>
+#budget{background:var(--sky);color:#fff}
+#budget .lead{color:#d6e6f5}
+.money{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:22px}
+.money div{background:rgba(255,255,255,.12);border-radius:16px;padding:14px}
+.money b{display:block;font-size:clamp(22px,5.5vw,32px);line-height:1.15}
+.money span{font-size:14px;color:#d6e6f5}
+.brow{display:grid;grid-template-columns:8em minmax(0,1fr) 5.5em;gap:10px;align-items:center;margin:9px 0;font-size:15px}
+.brow .m{height:12px;background:rgba(255,255,255,.18);border-radius:99px;overflow:hidden}
+.brow .m i{display:block;height:100%;background:#ffb47a;border-radius:99px}
+.brow b{text-align:end}
+.small{font-size:13px;color:#d6e6f5;margin-top:12px}
+</style>
+<section id="budget">
+  <div class="wrap">
+    <h2>الميزانية</h2>
+    <p class="lead">ميزانية الرود تريب بدون تذاكر الطيران والسيارة</p>
+    <div class="money">
+      <div><b>15,000</b><span>ريال الميزانية</span></div>
+      <div><b id="bPlan">–</b><span>ريال مخطط</span></div>
+      <div><b id="bLeft">–</b><span>ريال احتياط</span></div>
+    </div>
+    <div id="brows"></div>
+    <p class="small">توزيع تقديري للتخطيط، مو أسعار نهائية. الـ RV مبني على عرض سعر تقريبي، والدولار محسوب على 3.75 ريال.</p>
+  </div>
+</section>
+
+<style>
+.packs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.pk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.pk h3{margin:0 0 6px;font-size:18px}
+.pk label{display:flex;gap:10px;align-items:center;padding:7px 0;cursor:pointer;font-size:16px;min-height:40px}
+.pk input{width:22px;height:22px;accent-color:var(--ok);flex:none}
+.pk input:checked+span{text-decoration:line-through;color:var(--mute)}
+.prog{font-weight:700;color:var(--ok)}
+.reset{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:99px;padding:8px 16px;min-height:44px;font:inherit;font-size:15px;cursor:pointer;margin-top:14px}
+</style>
+<section id="pack">
+  <div class="wrap">
+    <h2>قائمة التجهيز</h2>
+    <p class="lead">شيّك على اللي خلصته. <span class="prog" id="pProg"></span></p>
+    <div class="packs" id="packs"></div>
+    <button class="reset" id="reset">مسح كل الإشارات</button>
+  </div>
+</section>
+
+<style>
+#tips{background:var(--sand)}
+.tips{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.tip{background:var(--card);border-radius:18px;padding:16px;border:1px solid var(--line)}
+.tip h3{margin:0 0 4px;font-size:18px;color:var(--sun)}
+.tip p{margin:0;font-size:15px}
+.sos{margin-top:16px;background:#b3261e;color:#fff;border-radius:18px;padding:16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+.sos b{font-size:34px;line-height:1}
+footer{text-align:center;color:var(--mute);font-size:14px;padding:30px 16px 40px}
+</style>
+<section id="tips">
+  <div class="wrap">
+    <h2>نصائح الطريق</h2>
+    <p class="lead">للسواقة في الغرب الأمريكي في الشتاء</p>
+    <div class="tips" id="tipsList"></div>
+    <div class="sos"><b>911</b><span>رقم الطوارئ في أمريكا: الشرطة والإسعاف والإطفاء</span></div>
+  </div>
+</section>
+<footer>رحلة دنفر 2027</footer>
+
+<script>
+{
+const $=s=>document.querySelector(s);
+const pd=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const t=new Date();const today=new Date(t.getFullYear(),t.getMonth(),t.getDate());
+const left=s=>Math.max(0,Math.round((pd(s)-today)/864e5));
+$('#c1').textContent=left('2027-01-06');$('#c2').textContent=left('2027-01-25');
+
+const plane='<svg width="26" height="26" viewBox="0 0 24 24" fill="var(--sky)" aria-hidden="true"><path d="M21 16v-2l-8-5V3.5a1.5 1.5 0 0 0-3 0V9l-8 5v2l8-2.5V19l-2 1.5V22l3.5-1 3.5 1v-1.5L13 19v-5.5z"/></svg>';
+const legs=[
+ ['المدينة ← إسطنبول','الخطوط السعودية · شخصين · سياحي','6','يناير'],
+ ['إسطنبول ← دنفر','الخطوط التركية · رحلة مباشرة','',''],
+];
+$('#legs').innerHTML=legs.map(([a,b,d,m])=>`<div class="leg"><div class="ic">${plane}</div><div><h3>${a}</h3><p>${b}</p></div><div class="d">${d||'—'}<small>${m}</small></div></div>`).join('');
+
+const tl=[
+ ['6 يناير','السفر من المدينة','إلى إسطنبول ثم دنفر',0],
+ ['يناير','أيام في دنفر','الإقامة عند الأهل ومشتريات كوستكو',0],
+ ['25 يناير','انطلاق الرود تريب','من دنفر جنوباً باتجاه فينكس',1],
+ ['27 يناير','استلام الـ RV في فينكس','إيقاف السيارة في مواقف آمنة، وأول ليلة في مخيم داخل المدينة',1],
+ ['آخر يناير – بداية فبراير','أيام الـ RV','مخيمات على بحيرات وجبال، ورصد نجوم وتكوينات صخرية',1],
+ ['5 فبراير','تسليم الـ RV','استلام السيارة والتجهز لطريق الرجعة',1],
+ ['10 فبراير','الرجعة لدنفر','نهاية الرود تريب',1],
+];
+$('#tl').innerHTML=tl.map(([w,h,p,x])=>`<div class="st"><div class="when">${w}${x?'<span class="tag">مبدئي</span>':''}</div><h3>${h}</h3><p>${p}</p></div>`).join('');
+
+const art={
+ mtn:'<svg width="70" height="50" viewBox="0 0 70 50" aria-hidden="true"><path d="M0 50 L22 12 L34 30 L46 6 L70 50Z" fill="#2a4767"/><path d="M46 6 L52 17 L46 15 L41 18Z" fill="#fff"/></svg>',
+ cac:'<svg width="70" height="50" viewBox="0 0 70 50" aria-hidden="true"><circle cx="54" cy="14" r="8" fill="#ffc46b"/><path d="M32 50 V12 a5 5 0 0 1 10 0 V50Z M22 30 V20 a4 4 0 0 1 8 0 V34 H32 V40 H26 a4 4 0 0 1-4-4Z" fill="#2f8f5b"/><path d="M0 46 H70 V50 H0Z" fill="#c4643a"/></svg>',
+ rv:'<svg width="70" height="50" viewBox="0 0 70 50" aria-hidden="true"><path d="M4 18 H48 L60 28 V40 H4Z" fill="#fff" stroke="#1f5f99" stroke-width="3"/><path d="M10 24 H22 V31 H10Z M28 24 H40 V31 H28Z" fill="#9cc6ea"/><circle cx="16" cy="41" r="5" fill="#1b2633"/><circle cx="48" cy="41" r="5" fill="#1b2633"/></svg>',
+ lake:'<svg width="70" height="50" viewBox="0 0 70 50" aria-hidden="true"><path d="M0 34 L18 10 L30 26 L42 14 L70 34Z" fill="#3b6e5a"/><path d="M0 34 H70 V50 H0Z" fill="#4a9ad6"/><path d="M8 42 H24 M40 44 H60" stroke="#fff" stroke-width="2"/></svg>',
+};
+const stops=[
+ ['mtn','#dcebf7','دنفر','نقطة البداية والنهاية، ومشتريات كوستكو قبل الطلعة'],
+ ['cac','#f6e3cf','فينكس','إيقاف السيارة واستلام الـ RV'],
+ ['rv','#e3eefa','أيام الـ RV','8 إلى 9 أيام، بدون سواقة على ثلج أو جليد'],
+ ['lake','#dff1ea','بحيرات وصحاري','مخيمات بإطلالات، ونجوم، وصخور غريبة الشكل'],
+];
+$('#stops').innerHTML=stops.map(([a,bg,h,p])=>`<div class="stop"><div class="top" style="background:${bg}">${art[a]}</div><div class="b"><h3>${h}</h3><p>${p}</p></div></div>`).join('');
+
+const RATE=3.75,CAP=15000;
+const bud=[['الـ RV',Math.round(1100*RATE)],['السكن',3500],['الوقود',2200],['الأكل',1800],['مخيمات ومداخل',900],['مواقف السيارة',500],['أنشطة',800]];
+const plan=bud.reduce((s,x)=>s+x[1],0),mx=Math.max(...bud.map(x=>x[1]));
+const f=n=>n.toLocaleString('en-US');
+$('#bPlan').textContent=f(plan);$('#bLeft').textContent=f(CAP-plan);
+$('#brows').innerHTML=bud.map(([k,v])=>`<div class="brow"><span>${k}</span><span class="m"><i style="width:${v/mx*100}%"></i></span><b>${f(v)}</b></div>`).join('');
+
+const packs={
+ 'الأوراق':['الجواز والتأشيرة','رخصة القيادة','تأمين السفر','نسخ من الحجوزات على الجوال'],
+ 'قبل السفر':['اختيار المقاعد على رحلة السعودية','حجز الـ RV','حجز مواقف للسيارة في فينكس','تحميل خرائط أوفلاين'],
+ 'الطريق':['جاكيت وملابس شتوية','شاحن سيارة وكيبلات','مصباح يدوي','أكل جاهز وسناكات من كوستكو'],
+};
+let saved={};try{saved=JSON.parse(localStorage.getItem('denver-pack'))||{}}catch(e){}
+const persist=()=>{try{localStorage.setItem('denver-pack',JSON.stringify(saved))}catch(e){}};
+let i=0;
+$('#packs').innerHTML=Object.entries(packs).map(([h,items])=>`<div class="pk"><h3>${h}</h3>${items.map(x=>{const id='p'+(i++);return`<label><input type="checkbox" id="${id}"${saved[id]?' checked':''}><span>${x}</span></label>`}).join('')}</div>`).join('');
+const prog=()=>{const all=document.querySelectorAll('#packs input'),d=[...all].filter(x=>x.checked).length;$('#pProg').textContent=`خلصت ${d} من ${all.length}`};
+$('#packs').addEventListener('change',e=>{saved[e.target.id]=e.target.checked;persist();prog()});
+$('#reset').addEventListener('click',()=>{saved={};persist();document.querySelectorAll('#packs input').forEach(x=>x.checked=false);prog()});
+prog();
+
+const tips=[
+ ['شيّك الطرق كل صباح','موقع وزارة النقل في كل ولاية يعرض الإغلاقات والثلج، مثل cotrip.org في كولورادو و az511.gov في أريزونا.'],
+ ['ابتعد عن الممرات الجبلية وقت العواصف','إذا فيه تحذير ثلج، أجّل يوم أو خذ طريق أخفض. الـ RV بالذات لا تسوقه على جليد.'],
+ ['عبّ البنزين بدري','في الصحراء المحطات متباعدة، عبّ إذا وصل النص.'],
+ ['أول ليلة بالـ RV في مدينة','مخيم فيه كهرباء وماء عشان تتعود على التشغيل قبل الأماكن البعيدة.'],
+];
+$('#tipsList').innerHTML=tips.map(([h,p])=>`<div class="tip"><h3>${h}</h3><p>${p}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
